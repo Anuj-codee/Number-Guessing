@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    background-color: darkmagenta;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.form{
+    font-family: 'roboto';
+    padding: 50px;
+    height: 500px;
+    width: 400px;
+    background-color: #212121;
+    color: aliceblue;
+    align-items: center;
+    justify-content: center;
+}
+.title{
+    font-family: 'Bungee Tint';
+    font-size: 30px;
+    margin-left: 50px;
+    color: greenyellow;
+}
+.main{
+    width: 400px;
+    margin: 40px 100px;
+}
+.main label{
+    font-family: 'Roboto';
+    padding-left: 10px;
+    color: blanchedalmond;
+    font-size: 30px;
+}
+#guessfield{
+    display: flex;
+    height: 50px;
+    width: 200px;
+    font-size: 1rem;
+    padding-left: 20px;
+}
+.guess_submit{
+    height: 50px;
+    width: 100px;
+    color: white;
+    background-color: black;
+    padding: 5px;
+    margin-left: 50px;
+}
+.resultparas{
+    font-size: 1.5rem;
+}

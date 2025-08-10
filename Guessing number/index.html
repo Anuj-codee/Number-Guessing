@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the Number</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Bungee+Tint&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="form">
+        <div class="title">Guess the Number between 1 to 100</div>
+        <br>
+        <p style="margin-left: 40px;">Try and guess number between 1 to 100.</p>
+        <p style="margin-left: 40px;">You have 10 guess to Guess the right number</p>
+        <form class="main">
+            <label for="guessfield">Guess a Number</label>
+            <br>
+            <br>
+            <input type="text" id="guessfield" class="guessfield" placeholder="Enter a Number">
+            <br>
+            <input type="submit" id="submit" value="Submit Guess" class="guess_submit">
+        </form>
+
+        <div class="resultparas">
+            <p>Previous guesses : <span class="guesses"></span></p>
+            <p>Guesses remaining: <span class="lastresult">10</span></p>
+            <p class="low_or_high"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
